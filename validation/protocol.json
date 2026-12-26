@@ -1,0 +1,11 @@
+{
+  "seed": 724199,
+  "objects_per_shape": 12,
+  "shapes": ["box", "cylinder"],
+  "mass_log_noise": 0.30,
+  "friction_log_noise": 0.32,
+  "gravity_scale": 1.25,
+  "contact_time": 0.022,
+  "offset_m": 0.009,
+  "bootstrap_samples": 3000
+}

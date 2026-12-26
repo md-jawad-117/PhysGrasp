@@ -1,0 +1,10 @@
+{
+  "seed": 933761,
+  "objects_per_shape": 18,
+  "contact_time": 0.022,
+  "stress_contact_time": 0.026,
+  "mass_log_noise": 0.30,
+  "friction_log_noise": 0.32,
+  "nominal_tolerance": 0.02,
+  "bootstrap_samples": 3000
+}

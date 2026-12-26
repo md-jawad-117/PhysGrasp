@@ -1,0 +1,14 @@
+{
+  "seed": 9127,
+  "train_objects": 12,
+  "validation_objects": 8,
+  "test_objects": 6,
+  "forces_n": [1.5, 3, 5, 8, 12, 18, 27, 38],
+  "training_fractions": [0.33, 1.0],
+  "training_seeds": [11],
+  "epochs": 120,
+  "target_success": 0.85,
+  "mass_log_noise": 0.30,
+  "friction_log_noise": 0.32,
+  "bootstrap_samples": 300
+}

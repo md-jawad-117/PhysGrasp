@@ -1,0 +1,18 @@
+{
+  "rule": {
+    "multiplier": 1.25,
+    "floor_n": 3.0,
+    "cap_n": 27.0
+  },
+  "force_ladder_n": [
+    1.5,
+    3.0,
+    5.0,
+    8.0,
+    12.0,
+    18.0,
+    27.0,
+    38.0
+  ],
+  "calibration_protocol": "Previous PhysGrasp robustness cohort, nominal and 22 ms pad contact"
+}

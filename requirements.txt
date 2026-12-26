@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+mujoco==3.3.7
+numpy==2.4.3
+torch==2.12.0+cpu
+matplotlib==3.10.8
+imageio==2.37.3
+pillow>=10.1
+glfw==2.11.1
+PyOpenGL==4.0.0

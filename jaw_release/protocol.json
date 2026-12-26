@@ -1,0 +1,8 @@
+{
+  "seed": 516937,
+  "objects_per_shape": 40,
+  "mass_log_sd": 0.45,
+  "friction_log_sd": 0.48,
+  "contact_time": 0.022,
+  "bootstrap_samples": 5000
+}

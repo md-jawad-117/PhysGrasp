@@ -1,0 +1,3 @@
+# Preserve the pinned vendor bytes and the Python source used in run fingerprints.
+assets/** -text
+*.py -text
